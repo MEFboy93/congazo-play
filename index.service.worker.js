@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798721181|4812463';
+const CACHE_VERSION = '1798724320|5106608';
 /** @type {string} */
 const CACHE_PREFIX = 'Chinchon-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
